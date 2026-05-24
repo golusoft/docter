@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff8ff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c6feb"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="120" r="240" fill="#1c6feb" opacity="0.06"/>
+  <circle cx="120" cy="540" r="220" fill="#06b6d4" opacity="0.07"/>
+  <g transform="translate(80,80)">
+    <rect width="100" height="100" rx="24" fill="url(#logo)"/>
+    <path d="M34 28v18a16 16 0 0 0 32 0V28" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="34" cy="28" r="5" fill="#fff"/>
+    <circle cx="66" cy="28" r="5" fill="#fff"/>
+    <circle cx="70" cy="62" r="10" fill="#fff"/>
+  </g>
+  <text x="80" y="280" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="68" font-weight="800" fill="#142a54">
+    Sheikhpura Children's Hospital
+  </text>
+  <text x="80" y="340" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="500" fill="#1c6feb">
+    Trusted 24x7 Pediatric Care in Sheikhpura, Bihar
+  </text>
+  <g transform="translate(80,420)" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#155bd8">
+    <rect width="320" height="60" rx="30" fill="#1c6feb"/>
+    <text x="40" y="38" fill="#fff" font-weight="700">Book Appointment</text>
+    <rect x="350" width="320" height="60" rx="30" fill="#fff" stroke="#1c6feb" stroke-width="3"/>
+    <text x="390" y="38" font-weight="700" fill="#1c6feb">+91 90023 58479</text>
+  </g>
+  <text x="80" y="560" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#475569">
+    Pediatric Consultation • Vaccination • Newborn Care • Emergency • Growth Monitoring
+  </text>
+</svg>
